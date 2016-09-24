@@ -1,6 +1,20 @@
 # Introduction
-# Process
-# Dump
+## Getting started
+## Install
+## Licence
+
+# Dump a Process
+## Memocscope
+## Task manager
+## Memoscope API
+
+# Explore a Dump file
+## Types
+## Instances
+## Inspector
+## Compare/Diff
+
 # Threads
-# Memory
+
 # Analysis
+# Memory
