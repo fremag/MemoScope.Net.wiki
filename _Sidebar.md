@@ -1,4 +1,4 @@
-# Introduction
+# [[Introduction]]
 * Getting started
 * Install
 * Licence
