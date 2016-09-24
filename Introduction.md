@@ -35,3 +35,5 @@ Do what you want with this software and source code.
 The only important thing to know is that I can't be responsible for anything that could happen with it.
 If your life partner leaves you, your computer explodes, your car is smashed by a meteor or even if Asmodeus appears in your room etc : 
 **it can't be my fault**
+
+I will be very happy if you create an issue in this repository with a screenshot of MemoScope.Net running on your desktop.
