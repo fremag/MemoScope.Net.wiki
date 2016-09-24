@@ -1,7 +1,7 @@
 # [[Introduction]]
-* Getting started
-* Install
-* Licence
+* [Getting started]([[Introduction#getting-started]])
+* [Install]([[Introduction#install]])
+* [Licence]([[Introduction#licence]])
 
 # Dump a Process
 * Memocscope
