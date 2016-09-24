@@ -22,6 +22,16 @@ It can analyze :
 
 
 # Install
-
+* clone the repository from GitHub and run the solution with Visual Studio 2015 (with .Net 4.6)
+* get a version from [AppVeyor](https://ci.appveyor.com/project/fremag/memoscope-net):
+ * Debug: [x86](https://ci.appveyor.com/api/projects/fremag/memoscope-net/artifacts/MemoScope_x86_Debug.zip?job=Configuration%3A%20Debug%3B%20Platform%3A%20x86) [x64](https://ci.appveyor.com/api/projects/fremag/memoscope-net/artifacts/MemoScope_x64_Debug.zip?job=Configuration%3A%20Debug%3B%20Platform%3A%20x64)
+ * Release: [x86](https://ci.appveyor.com/api/projects/fremag/memoscope-net/artifacts/MemoScope_x86_Release.zip?job=Configuration%3A%20Release%3B%20Platform%3A%20x86) [x64](https://ci.appveyor.com/api/projects/fremag/memoscope-net/artifacts/MemoScope_x64_Release.zip?job=Configuration%3A%20Release%3B%20Platform%3A%20x64)
 
 # Licence
+**Public Domain**
+
+Do what you want with this software and source code.
+
+The only important thing to know is that I can't be responsible for anything that could happen with it.
+If your life partner leaves you, your computer explodes, your car is smashed by a meteor or even if Asmodeus appears in your room etc : 
+**it can't be my fault**
