@@ -15,6 +15,7 @@
 * Inspector
 * Compare/Diff
 
+# 
 # Threads
 * Thread Pool
 * Stack Trace
@@ -39,3 +40,8 @@
 * Handles
 * Segments
 * Regions
+
+# Misc
+* FAQ
+* MemoDummy
+
