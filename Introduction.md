@@ -3,7 +3,7 @@
 Memoscope is a tool to **dump** a .Net process' memory into a file: all data and threads state are saved.
 
 It's very useful to :  
-* **debug crashed process**: out of memory, dead lock, "" in infinite loop or fatal exception
+* **debug crashed process**: out of memory, dead lock, infinite loop or fatal exception
 * **find memory leaks**
 
 It can read it and analyze it to find information about:
