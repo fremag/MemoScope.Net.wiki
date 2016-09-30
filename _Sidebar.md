@@ -3,10 +3,10 @@
 * [Install](Introduction#install)
 * [Licence](Introduction#licence)
 
-# Dump a Process
-* Memoscope
-* Task manager
-* Memoscope API
+# [[Dump a Process|DumpProcess]]
+* [Memoscope](DumpProcess#memoscope)
+* [Task manager](DumpProcess#task-manager)
+* [Memoscope API](DumpProcess#memoscope-api)
 
 # Explore a Dump file
 * Types
