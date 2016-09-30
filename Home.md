@@ -2,4 +2,6 @@
 
 Dump and analyze .Net process memory.
 
-[[/img/memoscope_type_stats.png]]
+[[/img/MemoScope_Basics.gif]]
+
+[[/img/MemoScope_Bookmarks.gif]]
