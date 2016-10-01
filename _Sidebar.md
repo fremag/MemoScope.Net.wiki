@@ -3,7 +3,7 @@
 * [Install](Introduction#install)
 * [Licence](Introduction#licence)
 
-# [Dump a Process](DumpProcess)
+# [[Dump a Process]]
 * [Memoscope](DumpProcess#memoscope)
 * [Task manager](DumpProcess#task-manager)
 * [Memoscope API](DumpProcess#memoscope-api)
