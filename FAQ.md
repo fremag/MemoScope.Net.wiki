@@ -12,7 +12,7 @@ No other access to the network will be made, trust me and check the code if you 
 It happens if you already have a dump file openened in MemoScope. The underlying library (ClrMd, Dbghelp) can dump only if nothing is loaded. I don't know why but I'm sure there is a good reason.
 
 ## It's very slow
-Performance is a feature. I coded and made all tests on my old home computer : laptop with [Core i7 2630Q**M**](http://ark.intel.com/fr/products/52219/Intel-Core-i7-2630QM-Processor-6M-Cache-up-to-2_90-GHz), 6 Go RAM and a 500 Go drive. I bought it in 2011 so it's quite old but fast enough to run MemoScope.
+[Performance is a feature](https://blog.codinghorror.com/performance-is-a-feature/). I coded and made all tests on my old home computer : laptop with [Core i7 2630Q**M**](http://ark.intel.com/fr/products/52219/Intel-Core-i7-2630QM-Processor-6M-Cache-up-to-2_90-GHz), 6 Go RAM and a 500 Go drive. I bought it in 2011 so it's quite old but fast enough to run MemoScope.
 
 ### Is is the first time you load this dump file ?
 When loading a dump for the first time, MemoScope creates a SQLite database used as a cache.
