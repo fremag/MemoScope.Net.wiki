@@ -22,7 +22,7 @@ Select your process ([[MemoDummy]]) and right click on it:
 
 [[/img/TaskManager_French.png]]
 
-Click on "Create a dump file" / "Créer un fichier de vidage" 
+Click on "Create a dump file" ( "Créer un fichier de vidage" )
 
 [[/img/TaskManager_French_Dumped.png]]
 
@@ -30,6 +30,16 @@ Then your dump file is created.
 
 
 # MemoScope API
+
+Sometimes, you want your process to be dumped at a specific point of your code / runtime.
+A good way to obtain a dump when and where you want is to call MemoScope API in your code:
+Request a dump in your application code:
+```C#
+var client = new MemoScopeClient();
+client.Open();
+client.DumpMe();
+```
+Start MemoScope and your application will connect to it and send a dump request.
 
 # Others
 * [ProcDump](https://technet.microsoft.com/en-us/sysinternals/dd996900.aspx)
