@@ -42,6 +42,6 @@
 * Regions
 
 # Misc
-* FAQ
+* [[FAQ]]
 * [[MemoDummy]]
 
