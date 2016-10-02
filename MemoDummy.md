@@ -6,4 +6,4 @@ It can run some "scripts" to create some memory issues:
 * create some deadlocks 
 * etc
 
-[[/img/MemoDummy.png]]
+[[/img/MemoDummy.jpg]]
