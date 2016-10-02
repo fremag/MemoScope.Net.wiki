@@ -4,9 +4,9 @@
 * [Licence](Introduction#licence)
 
 # [[Dump a Process]]
-* [Memoscope](DumpProcess#memoscope)
-* [Task manager](DumpProcess#task-manager)
-* [Memoscope API](DumpProcess#memoscope-api)
+* [Memoscope](Dump-a-process#memoscope)
+* [Task manager](Dump-a-process#task-manager)
+* [Memoscope API](Dump-a-process#memoscope-api)
 
 # Explore a Dump file
 * Types
