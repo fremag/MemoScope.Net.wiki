@@ -8,7 +8,7 @@
 * [Task manager](Dump-a-process#task-manager)
 * [Memoscope API](Dump-a-process#memoscope-api)
 
-# Explore a Dump file
+# [[Explore a Dump file]]
 * Types
 * Instances
 * Bookmarks
