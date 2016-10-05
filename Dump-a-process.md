@@ -16,18 +16,17 @@ In the "Main" toolbar, click on "Process" button.
 If your OS is 64 bit but your process is 32 bit, you must run the 32 bit version of TaskManager.
 It's located in **C:\Windows\SysWOW64\taskmgr.exe**
 
-Note: unfortunately for you, I only have the french version of Windows 7 at home so screenshots are in french.
-
 Select your process ([[MemoDummy]]) and right click on it:
 
-[[/img/TaskManager_French.png]]
+[[/img/TaskManager.png]]
 
 Click on "Create a dump file" ( "Créer un fichier de vidage" )
 
-[[/img/TaskManager_French_Dumped.png]]
+[[/img/TaskManager_Dumped.png]]
 
 Then your dump file is created.
 
+(thanks to @johnrp for the screenshots in english and win 10)
 
 # MemoScope API
 
