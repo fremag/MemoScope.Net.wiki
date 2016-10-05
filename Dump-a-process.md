@@ -16,11 +16,13 @@ In the "Main" toolbar, click on "Process" button.
 If your OS is 64 bit but your process is 32 bit, you must run the 32 bit version of TaskManager.
 It's located in **C:\Windows\SysWOW64\taskmgr.exe**
 
-Select your process ([[MemoDummy]]) and right click on it:
+Select your process and right click on it:
 
 [[/img/TaskManager.png]]
 
-Click on "Create a dump file" ( "Créer un fichier de vidage" )
+Nb: MemoScope works only on .Net processes, here Edge is selected just to take a screenshot.
+
+Click on "Create a dump file":
 
 [[/img/TaskManager_Dumped.png]]
 
