@@ -11,6 +11,26 @@ In the "Main" toolbar, click on "Process" button.
 
 [[/img/MemoScope_MainBar_DumpProcess.png]]
 
+First you will have to select a "Root dir" folder where your dump files will be stored:
+[[/img/MemoScope_Explorer_RootDir.png]]
+
+Then select a process in the combobox:
+[[/img/MemoScope_Process_Select.gif]]
+
+Another way to select a process : 
+* "drag" the "Bow" button ie click on the button but don't release the button yet
+* MemoScope main window is minimized
+* your mouse cursor will look like an arrow
+* move it over the process' window you want to dump
+* release the mouse button
+* MemoScope main window is back to normal state
+* Your process is selected
+
+[[/img/MemoScope_DragOverProcess.gif]]
+
+
+
+
 # Task Manager
 
 If your OS is 64 bit but your process is 32 bit, you must run the 32 bit version of TaskManager.
