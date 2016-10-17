@@ -14,6 +14,7 @@ In the "Main" toolbar, click on "Process" button.
 First you will have to select a "Root dir" folder where your dump files will be stored:
 [[/img/MemoScope_Explorer_RootDir.png]]
 
+## Select Process
 Then select a process in the combobox:
 [[/img/MemoScope_Process_Select.gif]]
 
@@ -28,8 +29,21 @@ Another way to select a process :
 
 [[/img/MemoScope_DragOverProcess.gif]]
 
+## Monitor Process
+MemoScope will display and chart informations about selected process :
+* Start, total process and user processor time
+* Handle count
+* Paged, Virtual, Working set memory
 
+[[/img/MemoScope_Process_Monitoring.gif]]
 
+## Dump Process
+
+[[/img/MemoScope_Process_Dump.gif]]
+
+## Dump Triggers
+
+[[/img/MemoScope_Process_DragDropValue.gif]]
 
 # Task Manager
 
