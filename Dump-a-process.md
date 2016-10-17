@@ -59,6 +59,8 @@ Examples:
 * WorkingSet > 200e6 : dump when working set memory is higher than 200 Mo
 * 
 To be continued...
+
+
 # Task Manager
 
 If your OS is 64 bit but your process is 32 bit, you must run the 32 bit version of TaskManager.
