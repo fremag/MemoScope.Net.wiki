@@ -39,12 +39,26 @@ MemoScope will display and chart informations about selected process :
 
 ## Dump Process
 
+There are two ways to dump:
+* Once: click the "Dump Process Now" button (with the green arrow)
+* Periodically: input a timespan and click on the "Start time" button (with the clock)
+MemoScope will dump the process at the end of every period of time.
+
 [[/img/MemoScope_Process_Dump.gif]]
+
+Once the memory is dumped, a message is displayed in the notification area. 
+
+[[img/Memocope_Process_DumpedNotification.png]]
 
 ## Dump Triggers
 
+Just drag & drop some values from the grid and write a condition in C#.
 [[/img/MemoScope_Process_DragDropValue.gif]]
 
+Examples:
+* WorkingSet > 200e6 : dump when working set memory is higher than 200 Mo
+* 
+To be continued...
 # Task Manager
 
 If your OS is 64 bit but your process is 32 bit, you must run the 32 bit version of TaskManager.
