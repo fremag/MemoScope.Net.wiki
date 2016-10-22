@@ -57,8 +57,15 @@ Just drag & drop some values from the grid and write a condition in C#.
 
 Examples:
 * WorkingSet > 200e6 : dump when working set memory is higher than 200 Mo
-* 
-To be continued...
+* Here is a more comple expression:
+```C#
+    PagedMemory > 200e6
+|| File.Exists(@"c: \temp\toto.txt")
+|| (    DateTime.Now.Hour > 22  
+     && Environment.GetEnvironmentVariable("MyVar") == "OK")
+|| (UserTime.TotalMinutes > Math.PI)
+```
+
 
 
 # Task Manager
