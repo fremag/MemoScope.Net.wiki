@@ -23,6 +23,9 @@ It can analyze :
 
 # Install
 * **Source Code**: clone the [repository](https://github.com/fremag/MemoScope.Net.git) from GitHub and run the solution with Visual Studio 2015 (with .Net 4.6)
+The solution uses Nugget so don't forget to restaore packages before the first build.
+
+
 * **Binaries**: get a build from [AppVeyor](https://ci.appveyor.com/project/fremag/memoscope-net):
  * Debug: [x86](https://ci.appveyor.com/api/projects/fremag/memoscope-net/artifacts/MemoScope_x86_Debug.zip?job=Configuration%3A%20Debug%3B%20Platform%3A%20x86) [x64](https://ci.appveyor.com/api/projects/fremag/memoscope-net/artifacts/MemoScope_x64_Debug.zip?job=Configuration%3A%20Debug%3B%20Platform%3A%20x64)
  * Release: [x86](https://ci.appveyor.com/api/projects/fremag/memoscope-net/artifacts/MemoScope_x86_Release.zip?job=Configuration%3A%20Release%3B%20Platform%3A%20x86) [x64](https://ci.appveyor.com/api/projects/fremag/memoscope-net/artifacts/MemoScope_x64_Release.zip?job=Configuration%3A%20Release%3B%20Platform%3A%20x64)
