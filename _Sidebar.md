@@ -9,6 +9,7 @@
 * [Memoscope API](Dump-a-process#memoscope-api)
 
 # [[Explore a Dump file]]
+* [[Open Dump file]]
 * Types
 * Instances
 * Bookmarks
