@@ -10,13 +10,13 @@
 
 # [[Explore a Dump file]]
 * [[Open Dump file]]
-* Types
-* Instances
-* Bookmarks
-* Inspector
-* Compare/Diff
+* [[Types statistics]]
+* [[Instances]]
+* [[Inspector]]
+* [[Bookmarks]]
+* [[Diff / Compare|Compare Dump Files]]
 
-# 
+
 # Threads
 * Thread Pool
 * Stack Trace
