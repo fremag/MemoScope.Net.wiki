@@ -66,7 +66,7 @@ Examples:
 || (UserTime.TotalMinutes > Math.PI)
 ```
 
-
+Code can use any method from thses types: DateTime, TimeSpan, Regex, Math, File, Environment
 
 # Task Manager
 
