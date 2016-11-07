@@ -12,6 +12,8 @@
 * [[Open Dump file]]
 * [[Types statistics]]
 * [[Instances]]
+* [[Export]]
+* [[Instance Details]]
 * [[Inspector]]
 * [[Bookmarks]]
 * [[Diff / Compare|Compare Dump Files]]
