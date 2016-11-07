@@ -5,5 +5,9 @@ Select the "string" type in "Type statistics" module:
 And display all instances:
 [[/img/Instances_Strings.gif]]
 
-Of course, it works with more complex types:
+On the left side, you will find all type's fields.
+Properties are followed by a "[ * ]" . 
+Check a field to add a column with its value.
+
+Of course, it works with more complex types and subfields:
 [[/img/Instances_Fileds.png]]
