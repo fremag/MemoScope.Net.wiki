@@ -14,10 +14,3 @@ You can filter instances with a C# expression:
 
 The syntax is not obvious, let me try to explain it.
 (later :)
-
-# Copy/Paste
-[[/img/Instances_CopyPaste.gif]]
-
-# Export to CSV file
-
- 
