@@ -12,6 +12,7 @@
 * [[Open Dump file]]
 * [[Types statistics]]
 * [[Instances]]
+* [[Filters]]
 * [[Export]]
 * [[Instance Details]]
 * [[Inspector]]
