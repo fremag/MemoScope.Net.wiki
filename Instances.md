@@ -7,10 +7,3 @@ And display all instances:
 
 Of course, it works with more complex types:
 [[/img/Instances_Fileds.png]]
-
-# Filters
-You can filter instances with a C# expression:
-[[/img/Instances_Filter.gif]]
-
-The syntax is not obvious, let me try to explain it.
-(later :)
