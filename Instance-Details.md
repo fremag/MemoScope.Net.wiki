@@ -2,7 +2,8 @@ Every time you see a table with a column '**Address**', you can display details 
 * Fields / properties values 
 * Instances referencing the selected instance
 
-[[/img/Instance_Details.gif]]
+[[[/img/Instance_Details.gif]]](https://raw.githubusercontent.com/wiki/fremag/MemoScope.Net/img/Instance_Details.gif)
+
 
 To open the details module:
 * double click on the cell containing the address
