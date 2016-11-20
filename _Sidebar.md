@@ -17,17 +17,9 @@
 * [[Instance Details]]
 * [[Inspector]]
 * [[Bookmarks]]
-* [[Diff / Compare|Compare Dump Files]]
-
-
-# Threads
-* Thread Pool
-* Stack Trace
-* Stack
-* Exceptions
-* Blocking Objects / Deadlocks
 
 # Analysis
+* [[Diff / Compare|Compare Dump Files]]
 * Strings
 * Root Path
 * Referers
@@ -36,6 +28,13 @@
 * Lone Targets
 * Arrays
 * Disposable Types
+
+# Threads
+* Thread Pool
+* Stack Trace
+* Stack
+* Exceptions
+* Blocking Objects / Deadlocks
 
 # Memory
 * Modules
