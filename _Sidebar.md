@@ -20,14 +20,14 @@
 
 # Analysis
 * [[Diff / Compare|Compare Dump Files]]
-* Strings
-* Root Path
-* Referers
-* Delegates
-* Delegate Targets
-* Lone Targets
-* Arrays
-* Disposable Types
+* [[Strings]]
+* [[Root Path]]
+* [[Referers]]
+* [[Delegates]]
+* [[Delegate Targets]]
+* [[Lone Targets]]
+* [[Arrays]]
+* [[Disposable Types]]
 
 # Threads
 * Thread Pool
