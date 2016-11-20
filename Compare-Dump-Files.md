@@ -9,3 +9,5 @@ There are two ways to sort the rows:
 * Value: classic sort based on cell content
 * AbsValue:  sort on absolute value of the cell. -6345 is higher than +321 for instance.
 It allows to see quickly the biggest differences between two dumps.
+
+Note: double click on a cell to open all type's instances from the dump.
