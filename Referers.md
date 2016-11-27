@@ -39,15 +39,15 @@ This information is displayed in MemoScope:
 
 Let's have a look at the result:
 
-| # | Type Name                                                   | # Instances | # References | References % | Field Name   |
-|---|-------------------------------------------------------------|-------------|--------------|--------------|--------------|
-| 1 | MemoDummy.ComplexObject                                     | 1,000       | 0            | 0.00 %       |              |
-| 2 | System.Object[]                                             | 9           | 667          | 66.70 %      | [ x ]        |
-| 3 | System.Collections.Generic.List< System.Object>             | 1           | 1            | 11.11 %      | _items       |
-| 4 | MemoDummy.RefererScript                                     | 1           | 1            | 11.11 %      | objectsArray |
-| 5 | System.Collections.Generic.HashSet+Slot< System.Object> [ ] | 7           | 333          | 33.30 %      | [ x ]        |
-| 6 | System.Collections.Generic.HashSet< System.Object>          | 1           | 1            | 14.29 %      | m_slots      |
-| 7 | MemoDummy.RefererScript                                     | 1           | 1            | 100.00 %     | objectsSet   |
+| # |   | Type Name                                                   | # Instances | # References | References % | Field Name   |
+|---|---|-------------------------------------------------------------|-------------|--------------|--------------|--------------|
+| 1 |  |MemoDummy.ComplexObject                                     | 1,000       | 0            | 0.00 %       |              |
+| 2 |  | System.Object[]                                             | 9           | 667          | 66.70 %      | [ x ]        |
+| 3 |  | System.Collections.Generic.List< System.Object>             | 1           | 1            | 11.11 %      | _items       |
+| 4 |  | MemoDummy.RefererScript                                     | 1           | 1            | 11.11 %      | objectsArray |
+| 5 |  | System.Collections.Generic.HashSet+Slot< System.Object> [ ] | 7           | 333          | 33.30 %      | [ x ]        |
+| 6 |  | System.Collections.Generic.HashSet< System.Object>          | 1           | 1            | 14.29 %      | m_slots      |
+| 7 |  | MemoDummy.RefererScript                                     | 1           | 1            | 100.00 %     | objectsSet   |
 
 * Line #1: there are 1000 instances of type: ComplexObject
 * Line #2: there are 9 instances of type Object[] (array of object) referencing 667 instances of the previous line (1000) = 66.7 % of them. The "[ x ]" in the field column means that all ComplexObjects are members of the array but not with teh same index.
