@@ -11,7 +11,11 @@ For each array type, the analyze will display:
 
 [[/img/MemoScope_Arrays_Result.gif]]
 
-Double click on a type or select it and click on "Array Instances" button to display statistics about all instances of this type
+Double click on a type or select it and click on "Array Instances" button to display statistics about all instances of this type:
+* Length: length of the array
+* Null Ratio: number of null items / length
+* Unique Ratio: checks all values in the array and count unique values / address and compares it to the length. 100% unique ratio means all items are unique and the array doesn't contain the same value / address twice.
+
 
 [[/img/MemoScope_Arrays_Instances.gif]]
 [[/img/MemoScope_Arrays_Content.gif]]
