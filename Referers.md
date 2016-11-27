@@ -1,5 +1,7 @@
 This module analyzes how some instances are refered: for a given set of instances, it will check all instances referencing them and do some stats about their type.
 
+Note: this module is quite complex and hard to explain so do not hesitate to ask question with an [Issue](https://github.com/fremag/MemoScope.Net/issues).
+
 Let's have a look a this code: [RefererScript.cs](https://github.com/fremag/MemoScope.Net/blob/master/MemoDummy/RefererScript.cs) in [[MemoDummy]]
 ```C#
   private List<object> objectsList;
