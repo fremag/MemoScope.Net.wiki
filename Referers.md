@@ -43,5 +43,11 @@ Let's have a look at the result:
 
 * #1: there are 1000 instances of type: ComplexObject
 * #2: there are 9 instances of type Object[] (array of object) referencing 667 instances of the previous line (1000) = 66.7 % of them. The "[ x ]" in the field column means that all ComplexObjects are members of the array but not with teh same index.
-* #3: There is one instance of type List<object> referencing one of the 9 instances of type Object[]. 1 on 9 = 11.11 %.
-This array is referenced in a field name "_items" (you can look at the [source code of List<>](https://github.com/dotnet/coreclr/blob/master/src/mscorlib/src/System/Collections/Generic/List.cs) to see that items are stored in a field name _items)
+* #3: there is one instance of type List<object> referencing one of the 9 instances of type Object[]. 1 on 9 = 11.11 %.
+This array is referenced in a field name "_items" (you can look at the [source code of List<T>](https://github.com/dotnet/coreclr/blob/master/src/mscorlib/src/System/Collections/Generic/List.cs) to see that items are stored in a field name _items of type array of T[])
+* #4: one of the 9 (=11.11%) instances of Object[] is referenced by one instance of RefererScript.
+Look at the code, this is the instance defined by:
+```C#
+  private object[] objectsArray;
+```
+
