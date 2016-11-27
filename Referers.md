@@ -50,4 +50,11 @@ Look at the code, this is the instance defined by:
 ```C#
   private object[] objectsArray;
 ```
+* #5: let's go back one level up in the tree. This line means that 333 ComplexObject instances are referenced by 7 arrays of type HashSet.Slot<object>[]
+* #6: one instance of type HashSet.Slot<object>[] is referenced by one HashSet<object> instance in its filed "m_slots".
+* #7: the insance of type HashSet<object>  from previous level in the tree is referenced by one instance of type RefererScript and it's the one defined by line:
+```C#
+  private HashSet<object> objectsSet;
+```
+
 
