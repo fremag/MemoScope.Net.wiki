@@ -34,6 +34,6 @@ This piece of code will create NbObjects (=1000) instances of type ComplexObject
 
 This information is displayed in MemoScope:
 
-
+[[/img/MemoScope_Referers.gif]]
 
 
