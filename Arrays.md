@@ -16,6 +16,7 @@ Double click on a type or select it and click on "Array Instances" button to dis
 * Null Ratio: number of null items / length
 * Unique Ratio: checks all values in the array and count unique values / address and compares it to the length. 100% unique ratio means all items are unique and the array doesn't contain the same value / address twice.
 
-
 [[/img/MemoScope_Arrays_Instances.gif]]
+
+Double click on an address to display the array's items:
 [[/img/MemoScope_Arrays_Content.gif]]
