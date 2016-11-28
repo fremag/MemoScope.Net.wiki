@@ -1,8 +1,8 @@
-This analyze will display statistics about all array types.
+This analysis  will display statistics about all array types.
 
 [[/img/MemoScope_Arrays.gif]]
 
-For each array type, the analyze will display:
+For each array type, the analysis will display:
 * Type name
 * Nb Instances: count of instances of this type
 * Total Length: sum of the length of every array instance
