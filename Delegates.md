@@ -1,4 +1,7 @@
 MemoScope can analyze all types inheriting MultiCastDelegate class.
+Open a dump a file and click on "Delegate Types" command will display statistics about delegates:
+* Count: number of type instances 
+* Total Targets: sum of invocation lists from all type instances
 
 [[/img/MemoScope_Delegates.gif]]
 
