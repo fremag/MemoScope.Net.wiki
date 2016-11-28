@@ -1,0 +1,51 @@
+MemoScope can analyze all types inheriting MultiCastDelegate class.
+
+[[/img/MemoScope_Delegates.gif]]
+
+Let's have a look at the file : [SimpleEventScript.cs](https://github.com/fremag/MemoScope.Net/blob/master/MemoDummy/SimpleEventScript.cs)
+
+````C#
+        public override void Run()
+        {
+            objects = new List<object>();
+            for(int i=0; i < N; i++)
+            {
+                var obj = new ClassWithEventHandlers();
+                var firstCallBack = new FirstCallBacks();
+                var secondCallBack = new SecondCallBacks();
+                obj.FirstEventHandler += firstCallBack.MyFirstCallBack;
+                obj.SecondEventHandler += secondCallBack.MySecondCallBack;
+                if (i >= M)
+                {
+                    objects.Add(firstCallBack);
+                }
+                objects.Add(secondCallBack);
+                objects.Add(obj);
+            }
+        }
+    }
+
+    public class ClassWithEventHandlers
+    {
+        public delegate int MyIntDelegate(int x, int y);
+        public delegate void MyVoidDelegate(string s);
+
+        public event MyIntDelegate FirstEventHandler;
+        public event MyVoidDelegate SecondEventHandler;
+    }
+````
+
+It will create N ClassWithEventHandlers objects. 
+This class defines two delegate types:
+* MyIntDelegate
+* MyVoidDelegate
+
+And two events:
+* FirstEventHandler
+* SecondEventHandler
+
+The code will create N instances of type:
+* FirstCallBacks
+* SecondCallBacks
+And will add/subscribe the instances to events in ClassWithEventHandlers instances.
+
