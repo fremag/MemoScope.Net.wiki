@@ -55,3 +55,8 @@ And will add/subscribe the instances to events in ClassWithEventHandlers instanc
 [[/img/MemoScope_Delegates_Result.gif]]
 
 In this picture, we can see the instances of delegate types and the total number of target (method add to the event invocation list)
+
+Double click on a type or select it and click on the "Deletage Instances" command / button to display every instances and its number of targets:
+
+[[/img/MemoScope_Delegates_Instances.gif]]
+ 
