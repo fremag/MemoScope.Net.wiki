@@ -53,3 +53,5 @@ The code will create N instances of type:
 And will add/subscribe the instances to events in ClassWithEventHandlers instances.
 
 [[/img/MemoScope_Delegates_Result.gif]]
+
+In this picture, we can see the instances of delegate types and the total number of target (method add to the event invocation list)
