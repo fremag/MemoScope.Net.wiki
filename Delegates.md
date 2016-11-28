@@ -52,3 +52,4 @@ The code will create N instances of type:
 * SecondCallBacks
 And will add/subscribe the instances to events in ClassWithEventHandlers instances.
 
+[[/img/MemoScope_Delegates_Result.gif]]
