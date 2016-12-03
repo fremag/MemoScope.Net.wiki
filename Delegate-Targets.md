@@ -4,7 +4,7 @@ From the main [[Delegates]] module, you can display all instances of a type inhe
 * "Targets" : the number of elements in the delegate invocation list
 * "Field Name" : if the delegate instance is a referenced by an instance, this column will display the field and type name
 
-In this example, instances of type "MyIntDelegate" are members of type "ClassWithEventHandlers" in a field named "FirstEventHandler". Have a look at the [code](https://github.com/fremag/MemoScope.Net/blob/master/MemoDummy/SimpleEventScript.cs) where the dump comes from  :
+In this example, instances of type "MyIntDelegate" are members of type "ClassWithEventHandlers" in a field named "FirstEventHandler". Have a look at the [code](https://github.com/fremag/MemoScope.Net/blob/master/MemoDummy/SimpleEventScript.cs#L55) where the dump comes from  :
 ````C#
 public class ClassWithEventHandlers
 {
@@ -23,7 +23,7 @@ In this example, the delegate instance has only one "target":
 * Type: FirstCallBacks
 * Method: MyFirstCallBack
 
-Once again, it's consistent with the [code](https://github.com/fremag/MemoScope.Net/blob/master/MemoDummy/SimpleEventScript.cs) :
+Once again, it's consistent with the [code](https://github.com/fremag/MemoScope.Net/blob/master/MemoDummy/SimpleEventScript.cs#L24) :
 ````C#
 var obj = new ClassWithEventHandlers();
 var firstCallBack = new FirstCallBacks();
