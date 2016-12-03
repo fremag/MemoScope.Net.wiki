@@ -17,6 +17,17 @@ public class MyDisposableType : IDisposable
 This type will allocate an unmanaged memory area that is freed only by the Dispose method.
 
 In the [MemoDummy script](https://github.com/fremag/MemoScope.Net/blob/master/MemoDummy/DisposableTypesScript.cs#L18L26), N instances are created but are referenced so they should be garbage collected but they're not.
+````C#
+public override void Run()
+        {
+            for(int i=0; i < N; i++)
+            {
+                MyDisposableType obj = new MyDisposableType();
+            }
+
+            System.GC.WaitForFullGCComplete();
+}
+````
 
 Let's dump this and have a look at it:
 [[/img/MemoScope_DisposableTypes.gif]]
