@@ -4,7 +4,7 @@ First, [open the file](Open Dump File).
 
 Then, start to explore it:
 * [[Types statistics]]
-* [[Instances]]
+* [[Instances]]: [[display details|Instance Details]], [[filters|Filters]], [[export|Export]]
 * [[Inspector]]
 * [[Bookmarks]]
 * [[Diff / Compare|Compare Dump Files]] dump files
