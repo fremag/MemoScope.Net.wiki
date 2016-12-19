@@ -1,1 +1,1 @@
-.
+[[/img/MemoScope_Thread_Stack.gif]]
