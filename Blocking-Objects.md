@@ -2,7 +2,7 @@ From the main view, click on "blocking Objects" buttons (in Threads tab) to disp
 
 In a object is "Taken", it means a thread is blocked it's waiting for a notification from this object.
 
-[[/img/MemoScope_Thread_BlockingObjects.gif]]
+[[/img/MemoScope_BlockingObjects.gif]]
 
 With [[MemoDummy]]'s and [DeadLockedThreadScript](https://github.com/fremag/MemoScope.Net/blob/master/MemoDummy/DeadLockedThreadScript.cs#L9L44), it's easy to create deadlock where two threads are waiting for a ressource locked by the other thread.
 
