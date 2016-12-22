@@ -10,7 +10,6 @@ In the "Blocking Object", we can see that two instances of type string are locke
 * the first one (address: 25C42A8) is locked by thread with id 5 (name: "thread 1: locks A then B") and waited by thread with id 6 (and name: "thread 2: locks B then A")
 * the second one (address: 25C428C) is in opposite situation ie locked by thread #6 and waited by thread #5
 
+So obviusly, thread #5 and #6 are deadlocked !
+
 Nb: the hourglass icon means "waiting for", the lock icon means "locked by"
-
-
-	string	1	True	Monitor				
