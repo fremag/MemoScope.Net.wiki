@@ -22,9 +22,11 @@ catch (Exception e)
 }
 ````
 
-There is an obvious OutOfIndex excpetion because of the line
+There is an obvious IndexOutOfRangeException because of the line
 ````C#
     int x = arrayInt[arrayInt.Length];
 ````
 
 And it's caught and thrown in another simple Exception so the first one is nested in the new one.
+
+Nb: in the animation the french message "L'index se trouve en dehors des limites du tableau." means "Index was out of range."
