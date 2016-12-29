@@ -4,7 +4,7 @@ Clr Roots module display root objects ie the starting points for building retent
 * Local Variable
 * Strong Handle
 * Pinned Handle
-...
+* ...
 
 [[/img/MemoScope_ClrRoots.gif]]
 
