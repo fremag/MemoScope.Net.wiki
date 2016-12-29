@@ -1,4 +1,19 @@
+This module displays data about memory segments.
+For more information about CLr memory, read this [article](https://msdn.microsoft.com/en-us/library/ee787088(v=vs.110).aspx) or this [one](https://blogs.msdn.microsoft.com/tess/2008/04/17/how-does-the-gc-work-and-what-are-the-sizes-of-the-different-generations/)
+
+Here is an example of dump file generated with [[MemoDummy]]'s script: [FragmentedMemoryScript](https://github.com/fremag/MemoScope.Net/blob/master/MemoDummy/FragmentedMemoryScript.cs#L16L37)
+The script tries to allocate big arrays of double and ends with an OutOfMemoryException even if dozens of Mo are available.
+It fails because it can't find a large enough block of memory due to memory fragmentation.
+
 [[/img/MemoScope_Segments.gif]]
+
+The result is obvious when sen with [VMMap](https://technet.microsoft.com/en-us/sysinternals/vmmap)
+
+[[/img/VMMap_Memory.png]]
+
+[[/img/VMMap_FragmentedView.png]]
+
+Here are the data displayed by MemoScope:
 
 | Start    | Length     | Is Large | End      | Gen 0 Length | Gen 1 Length | Gen 2 Length | Is Ephemeral |
 |----------|------------|----------|----------|--------------|--------------|--------------|--------------|
@@ -25,8 +40,3 @@
 | 656C1000 | 64,000,032 | True     | 693CA020 | 0            | 0            | 64,000,032   | False        |
 | 77AD1000 | 64,000,032 | True     | 7B7DA020 | 0            | 0            | 64,000,032   | False        |
 
-[VMMap](https://technet.microsoft.com/en-us/sysinternals/vmmap)
-
-[[/img/VMMap_Memory.png]]
-
-[[/img/VMMap_FragmentedView.png]]
