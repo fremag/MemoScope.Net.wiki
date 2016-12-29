@@ -1,3 +1,6 @@
+This module displays information about memory regions.
+To be really honest, I'm not sure of what to do with this: it's available in [ClrMd](https://github.com/Microsoft/clrmd) so I made a module to display it...
+
 [[/img/MemoScope_Regions.gif]]
 
 | Start    | Size       | Type                    | Heap Number | Module |
