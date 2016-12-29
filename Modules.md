@@ -9,4 +9,4 @@ For instance, there is a bug in XmlSerializer explained in its [MSDN](https://ms
 
 Another [article](https://blogs.msdn.microsoft.com/tess/2006/02/15/net-memory-leak-xmlserializing-your-way-to-a-memory-leak/) gives more details about this memory leak.
 
-[[MemoDummy]] has a script ([XmlModuleGenerator](https://github.com/fremag/MemoScope.Net/blob/master/MemoDummy/XmlModuleGenerator.cs#L29L38))to create dozens of dynamically generated modules.
+[[MemoDummy]] has a script ([XmlModuleGenerator](https://github.com/fremag/MemoScope.Net/blob/master/MemoDummy/XmlModuleGenerator.cs#L29L38)) to create dozens of dynamically generated modules.
