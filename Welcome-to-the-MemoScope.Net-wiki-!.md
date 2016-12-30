@@ -1,4 +1,3 @@
-# Welcome to the MemoScope.Net wiki !
 
 Dump and analyze .Net process memory.
 
