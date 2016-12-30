@@ -18,7 +18,7 @@
 * [[Inspector]]
 * [[Bookmarks]]
 
-# Analysis
+# [[Analysis]]
 * [[Diff / Compare|Compare Dump Files]]
 * [[Strings]]
 * [[Root Path]]
