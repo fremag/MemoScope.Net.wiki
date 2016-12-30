@@ -2,7 +2,7 @@
 * [Getting started](Introduction#getting-started)
 * [Install](Introduction#install)
 * [Licence](Introduction#licence)
-* [Thanks to...](Introduction#Thanks-To)
+* [Thanks to...](Introduction#thanks-to)
 
 # [[Dump a Process]]
 * [Memoscope](Dump-a-process#memoscope)
