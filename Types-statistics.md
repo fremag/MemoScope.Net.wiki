@@ -12,4 +12,5 @@ You can filter types with a regular expression:
 # Alias
 You can define some aliases in Settings module:
 [[/img/Settings_TypeAliases.png]]
+
 [[/img/Settings_TypeAliases_Edit.png]]
