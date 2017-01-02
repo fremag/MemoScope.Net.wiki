@@ -52,3 +52,4 @@ I will be very happy if you create an issue in this repository with a screenshot
 * [Jacob Slusser](https://github.com/jacobslusser) for its [ScintillaNet](https://github.com/jacobslusser/ScintillaNET) component 
 * Alois Kraus for his [article](http://geekswithblogs.net/akraus1/archive/2012/05/20/149699.aspx) about delegate internals
 * [NLog](https://github.com/NLog/NLog) contributors 
+* [ScreenToGif](http://www.screentogif.com/): all screenshots and captures in the wiki were made with it.
