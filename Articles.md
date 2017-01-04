@@ -7,3 +7,4 @@ Some articles about memory, WinDbg, ClrMd etc
 * [How can you explore the managed heap in a .Net application ?](http://stackoverflow.com/questions/2957105/how-can-you-explore-the-managed-heap-in-a-net-application-to-identify-possible)
 * [Spotting a Memory Leak With WinDBG in .NET](http://humblecoder.co.uk/blog/2009/12/17/spotting-a-memory-leak-with-windbg-in-net/)
 * [DumpMiner: ui tool for playing with clrmd](https://mycodingplace.wordpress.com/2016/11/24/dumpminer-ui-tool-for-playing-with-clrmd/)
+* [.Net crash dump and live process inspection](https://blogs.msdn.microsoft.com/dotnet/2013/05/01/net-crash-dump-and-live-process-inspection/)
