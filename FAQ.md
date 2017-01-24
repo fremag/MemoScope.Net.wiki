@@ -30,3 +30,5 @@ Save the dump files on a SSD drive is a good idea. Unfortunately I don't have on
 
 MemoScope creates a cache file (a SQLIte database) to run analysis faster.
 It may store a lot of data : many giga bytes, depends on your dump file number of objects and references.
+
+##Test
