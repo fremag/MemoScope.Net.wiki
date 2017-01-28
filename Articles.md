@@ -13,3 +13,4 @@ Some articles about memory, WinDbg, ClrMd etc
 
 # About MemoScope.Net
 * [[Matthew Warren|http://mattwarren.org]]: [[Twitter|https://twitter.com/matthewwarren/status/821656942561165312]], [[How do .NET delegates work|http://mattwarren.org/2017/01/25/How-do-.NET-delegates-work/]]
+* [[The Wolf Report|http://michael-wolfenden.github.io/2017/01/19/january-19th-2017/]]
