@@ -9,3 +9,7 @@ Some articles about memory, WinDbg, ClrMd etc
 * [DumpMiner: ui tool for playing with clrmd](https://mycodingplace.wordpress.com/2016/11/24/dumpminer-ui-tool-for-playing-with-clrmd/)
 * [.Net crash dump and live process inspection](https://blogs.msdn.microsoft.com/dotnet/2013/05/01/net-crash-dump-and-live-process-inspection/)
 * [Analyzing live process memory with ClrMd](http://gigi.nullneuron.net/gigilabs/analyzing-live-process-memory-with-clrmd/)
+
+
+# About MemoScope.Net
+* [[Matthew Warren|http://mattwarren.org]]: [[Twitter|https://twitter.com/matthewwarren/status/821656942561165312]], [[How do .NET delegates work|http://mattwarren.org/2017/01/25/How-do-.NET-delegates-work/]]
