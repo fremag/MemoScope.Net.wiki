@@ -23,3 +23,5 @@
 * [[Matthew Warren|http://mattwarren.org]]: [[Twitter|https://twitter.com/matthewwarren/status/821656942561165312]], [[How do .NET delegates work|http://mattwarren.org/2017/01/25/How-do-.NET-delegates-work/]], [[Code Project|https://www.codeproject.com/articles/1167388/how-do-net-delegates-work]]
 * [[The Wolf Report|http://michael-wolfenden.github.io/2017/01/19/january-19th-2017/]]
 * [[Alexandre Borges|https://twitter.com/ale_sp_brazil]]: [[Twitter|https://twitter.com/ale_sp_brazil/status/821926008383270912]]
+* [[ExploitWareLabs|https://ko-kr.facebook.com/ExploitWareLabs/photos/a.361854183878462.84544.338832389513975/1329177637146107/?type=3]]
+* [[N0where.net|https://n0where.net/dump-and-analyze-net-applications-memory-memoscope-net/]]
