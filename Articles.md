@@ -25,3 +25,4 @@
 * [[Alexandre Borges|https://twitter.com/ale_sp_brazil]]: [[Twitter|https://twitter.com/ale_sp_brazil/status/821926008383270912]]
 * [[ExploitWareLabs|https://ko-kr.facebook.com/ExploitWareLabs/photos/a.361854183878462.84544.338832389513975/1329177637146107/?type=3]]
 * [[N0where.net|https://n0where.net/dump-and-analyze-net-applications-memory-memoscope-net/]]
+* [[Binni Shah|https://twitter.com/binitamshah/status/829904583182921731]]
