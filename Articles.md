@@ -26,3 +26,4 @@
 * [[ExploitWareLabs|https://ko-kr.facebook.com/ExploitWareLabs/photos/a.361854183878462.84544.338832389513975/1329177637146107/?type=3]]
 * [[N0where.net|https://n0where.net/dump-and-analyze-net-applications-memory-memoscope-net/]]
 * [[Binni Shah|https://twitter.com/binitamshah/status/829904583182921731]]
+* [[Pediy|http://bbs.pediy.com/thread-215924.htm]]
