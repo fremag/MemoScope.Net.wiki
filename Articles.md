@@ -3,6 +3,7 @@
 * [Generating .NET crash dumps automatically](https://stackoverflow.com/questions/1134048/generating-net-crash-dumps-automatically)
 * [Understanding different GC modes with Concurrency Visualizer](https://blogs.msdn.microsoft.com/seteplia/2017/01/05/understanding-different-gc-modes-with-concurrency-visualizer/)
 * [Significant Garbage Collector Changes in .NET 4.6.2](https://blogs.msdn.microsoft.com/alphageek/2017/01/24/significant-garbage-collector-changes-in-net-4-6-2/)
+* [[Analyzing a .NET Core Core Dump on Linux|http://blogs.microsoft.co.il/sasha/2017/02/26/analyzing-a-net-core-core-dump-on-linux/]]
 
 # WinDbg
 * [Debugging managed code memory leak with memory dump using Windbg](https://blogs.msdn.microsoft.com/paullou/2011/06/28/debugging-managed-code-memory-leak-with-memory-dump-using-windbg/)
@@ -27,3 +28,4 @@
 * [[N0where.net|https://n0where.net/dump-and-analyze-net-applications-memory-memoscope-net/]]
 * [[Binni Shah|https://twitter.com/binitamshah/status/829904583182921731]]
 * [[Pediy|http://bbs.pediy.com/thread-215924.htm]]
+* [[Tuts4You|https://forum.tuts4you.com/topic/39273-memoscopenet/]]
