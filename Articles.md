@@ -19,6 +19,8 @@
 * [Analyzing live process memory with ClrMd](http://gigi.nullneuron.net/gigilabs/analyzing-live-process-memory-with-clrmd/)
 * [DumpMiner: ui tool for playing with clrmd](https://mycodingplace.wordpress.com/2016/11/24/dumpminer-ui-tool-for-playing-with-clrmd/)
 * [Using CLRMD to replace KD/CDB/NTSD and maybe WinDbg?](http://blogs.microsoft.co.il/pavely/2015/05/14/using-clrmd-to-replace-kdcdbntsd-and-maybe-windbg/)
+* ClrMd Part1: [Going beyond SOS](http://labs.criteo.com/2017/02/going-beyond-sos-clrmd-part-1/) 
+* ClrMd Part2:  [From ClrRuntime to ClrHeap](http://labs.criteo.com/2017/03/clrmd-part-2-clrruntime-clrheap-traverse-managed-heap/)
 
 # MemoScope.Net
 * [[Matthew Warren|http://mattwarren.org]]: [[Twitter|https://twitter.com/matthewwarren/status/821656942561165312]], [[How do .NET delegates work|http://mattwarren.org/2017/01/25/How-do-.NET-delegates-work/]], [[Code Project|https://www.codeproject.com/articles/1167388/how-do-net-delegates-work]]
