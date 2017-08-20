@@ -32,3 +32,4 @@
 * [[Pediy|http://bbs.pediy.com/thread-215924.htm]]
 * [[Tuts4You|https://forum.tuts4you.com/topic/39273-memoscopenet/]]
 * [[MemoScope.Net - Think "WinDbg & ClrMd UI for the .NET Guy"|https://channel9.msdn.com/coding4fun/blog/MemoScopeNet-Think-WinDbg--ClrMd-UI-for-the-NET-Guy]]
+* [[MemAnalyzer|https://aloiskraus.wordpress.com/2017/08/17/memanalyzer-v2-5-released/]]
