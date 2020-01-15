@@ -1,6 +1,6 @@
 Here is a classic memory leak: 
 * add a method / callback from an instance to a delegate / event
-* don't keep any reference on the insatnce
+* don't keep any reference on the instance
 * never unsubcribe / remove from the delegate / event
 
 The "Lone Targets" analysis will help you to spot this kind of issues.
